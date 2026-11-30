@@ -12,7 +12,7 @@ This repository is a map of the multi-agent AI safety stack. It is designed for 
 
 Single-agent agentic safety — prompt-injection defence, guardrails, sandboxing, and benchmarks for individual agents — is deliberately out of scope; see [Related repositories](#related-repositories) for lists that cover it.
 
-As of October 23, 2026, the curated sections below contain 83 entries aligned to the repository taxonomy.
+As of November 30, 2026, the curated sections below contain 84 entries aligned to the repository taxonomy.
 
 ## Contents
 
@@ -78,6 +78,7 @@ Resources on the primitives that trustworthy agent-to-agent interaction depends 
 - **[Authenticated Delegation and Authorized AI Agents](https://arxiv.org/abs/2501.09674)** - OAuth and OpenID Connect extensions for scoped delegation to agents with clear chains of accountability. *Paper / authentication*
 - **[AIP: Agent Identity Protocol](https://arxiv.org/abs/2603.24775)** - Introduces invocation-bound capability tokens for verifiable identity, attenuated authorisation, provenance, and auditable multi-hop delegation across MCP, A2A, and HTTP. *Paper / verifiable delegation*
 - **[AECP: Artifact-Exclusive Communication Protocol for Multi-Agent Code Generation](https://arxiv.org/abs/2610.06481)** - Restricts inter-agent exchange to structured artifacts checked by the execution harness against recorded commitments, improving multi-agent coding performance while blocking the relay of malicious instructions between agents. *Paper / verifiable coordination*
+- **[From Conversations to Commitments: A Design Study of Shared Records for Agent-to-Business Coordination](https://arxiv.org/abs/2611.33373)** - Design study of Talea, which combines signed AT Protocol records with A2A task execution to tie agreements between independently operated agents to delegated authority, reserved resources and durable evidence, and identifies the access and release controls this still requires. *Paper / cross-organisational commitments*
 - **[Scaling Trust](https://aria.org.uk/opportunity-spaces/trust-everything-everywhere/scaling-trust/)** - ARIA programme building open tooling and foundational research for secure coordination between agents in adversarial settings. *Research programme / coordination*
 - **[Can Trustless Agents Be Trusted?](https://arxiv.org/abs/2606.26028)** - Empirical study of ERC-8004 identity and reputation registries showing weak evidence links, inactive registrations, low-cost reputation manipulation, and coordinated Sybil activity. *Paper / trust infrastructure*
 
