@@ -12,7 +12,7 @@ This repository is a map of the multi-agent AI safety stack. It is designed for 
 
 Single-agent agentic safety — prompt-injection defence, guardrails, sandboxing, and benchmarks for individual agents — is deliberately out of scope; see [Related repositories](#related-repositories) for lists that cover it.
 
-As of November 30, 2026, the curated sections below contain 86 entries aligned to the repository taxonomy.
+As of November 30, 2026, the curated sections below contain 87 entries aligned to the repository taxonomy.
 
 ## Contents
 
@@ -107,6 +107,7 @@ Methods for detecting, attributing, and intervening on unsafe behaviour across d
 - **[SafeFlow](https://github.com/Haowen-academic/SafeFlow)** - Research framework for building and evaluating safe multi-agent systems using taint propagation, context reconstruction, local tool checks and global validation. *Framework / workflow safety*
 - **[Robustness of Agentic AI Systems via Adversarially-Aligned Jacobian Regularization](https://arxiv.org/abs/2603.04378)** - Introduces trajectory-aligned regularisation for controlling policy sensitivity along adversarial optimisation directions in agentic minimax training. *Paper / adversarial stability*
 - **[Hidden Messages Between Diffusion Language Model Agents: Causal Evidence for Latent Communication](https://arxiv.org/abs/2610.28905)** - Shows causally that diffusion-LM agents pass compact messages through hidden states and that the receiving agent uses them, which text-based oversight of agent-to-agent channels would miss. *Paper / latent communication*
+- **[Language-Action Decoupling: Speech as a Weak Proxy for Action in LLM Hierarchies](https://arxiv.org/abs/2611.36778)** - Shows in a simulated trading firm of founder, manager and trader agents that the manager's messages rarely reveal its capital-allocation decisions, so monitors of agent hierarchies should track resource allocations alongside messages. *Paper / action monitoring*
 
 ---
 
