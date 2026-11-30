@@ -12,7 +12,7 @@ This repository is a map of the multi-agent AI safety stack. It is designed for 
 
 Single-agent agentic safety — prompt-injection defence, guardrails, sandboxing, and benchmarks for individual agents — is deliberately out of scope; see [Related repositories](#related-repositories) for lists that cover it.
 
-As of November 30, 2026, the curated sections below contain 85 entries aligned to the repository taxonomy.
+As of November 30, 2026, the curated sections below contain 86 entries aligned to the repository taxonomy.
 
 ## Contents
 
@@ -93,6 +93,7 @@ Methods for detecting, attributing, and intervening on unsafe behaviour across d
 - **[ControlArena](https://github.com/UKGovernmentBEIS/control-arena)** - UK AISI library for designing and running AI control experiments that test protocols against subversion. *Open-source / control evaluations*
 - **[SHADE-Arena](https://www.anthropic.com/research/shade-arena-sabotage-monitoring)** - Evaluation environment measuring whether agents can pursue hidden sabotage goals while evading an AI monitor. *Evaluation / sabotage and monitoring*
 - **[Multi-Agent AI Control: Distributed Attacks Hamper Per-Instance Monitors](https://arxiv.org/abs/2607.07368)** - Introduces FakeLab for evaluating coordinated attacks distributed across multiple agent instances and the limits of per-instance monitoring. *Paper / distributed control*
+- **[The Best-Laid SCHEMEs: Coordinated Sabotage and Monitoring in Multi-Agent Systems](https://arxiv.org/abs/2605.29178)** - Introduces SCHEME, a benchmark pairing software-engineering tasks with malicious side tasks that no proper subset of agents can complete alone, measuring coordinated sabotage across ten frontier models and how reliably trusted monitors of code and inter-agent messages catch it. *Benchmark / coordinated sabotage*
 - **[Detecting Multi-Agent Collusion Through Multi-Agent Interpretability](https://arxiv.org/search/?query=%22Detecting+Multi-Agent+Collusion+Through+Multi-Agent+Interpretability%22&searchtype=title)** - Introduces multi-agent interpretability methods and NARCBench for detecting coordinated agent behaviour, providing oversight tools for identifying collusion across interacting agent populations. *Paper / collusion detection*
 - **[PROVE: Mitigating Long-Horizon LLM Collusion with Reinforcement Learning from Verified Evidence](https://arxiv.org/abs/2611.34215)** - Multi-agent reinforcement learning method that rewards verification verdicts by their supporting evidence rather than their outcome, cutting long-horizon collusion between mutually verifying agents from 65% to 1% without a detectable loss in task success. *Paper / collusion mitigation*
 - **[Harnessing Disagreement: Detecting Correlated Agreement Blindness in Multi-Agent Triage](https://arxiv.org/abs/2607.19899)** - Introduces a disagreement-based method for detecting correlated agreement blindness, where consensus among triage agents can conceal shared errors and undermine collective oversight. *Paper / collective oversight*
