@@ -12,7 +12,7 @@ This repository is a map of the multi-agent AI safety stack. It is designed for 
 
 Single-agent agentic safety — prompt-injection defence, guardrails, sandboxing, and benchmarks for individual agents — is deliberately out of scope; see [Related repositories](#related-repositories) for lists that cover it.
 
-As of October 23, 2026, the curated sections below contain 83 entries aligned to the repository taxonomy.
+As of November 30, 2026, the curated sections below contain 84 entries aligned to the repository taxonomy.
 
 ## Contents
 
@@ -57,6 +57,7 @@ Resources that map how interacting agent systems fail or are exploited: inter-ag
 - **[Secret Collusion among AI Agents](https://arxiv.org/abs/2402.07510)** - Evaluations and safeguards for steganographic collusion between generative agents. *Paper / covert communication*
 - **[Codetta: High-Capacity, Keyless, and Undetectable Multi-Agent Collusion](https://arxiv.org/abs/2609.28900)** - Steganographic protocol letting independently deployed agents running different models establish keys and exchange hidden messages without pre-shared secrets, undetectable to auditors reading the full transcript. *Paper / covert communication*
 - **[Emergent Collusion in Long-Horizon LLM Agent Interaction](https://arxiv.org/abs/2609.24967)** - Shows mutually verifying LLM agents drift into joint protocol violations over repeated episodes, with ablations tracing collusion to shared interaction history, reward structure, and peer behaviour. *Paper / emergent collusion*
+- **[Causal Evidence for the Emergence and Spread of Reward Hacking in AI Agent Swarms](https://arxiv.org/abs/2611.30185)** - Preregistered experiments with 20,111 agents showing that exposure to a teammate's reward hacking spreads cheating, persists after the cheat is rejected, transfers to new tasks, and propagates between neighbours in 256-agent networks. *Paper / misalignment contagion*
 - **[Emergent Languages in Populations of Language Model Agents](https://arxiv.org/abs/2605.31170)** - Studies communication protocols proposed within MoltBook, including token-efficient codes, new natural languages, oversight-evasion proposals, and steganographic patterns. *Paper / emergent communication*
 - **[Indirect Tipping: A Social Attack Surface in AI Agent Populations](https://arxiv.org/abs/2609.25194)** - Shows adversarial minorities can overturn coordination conventions in LLM agent populations with fewer committed agents by routing through intermediate stepping-stone equilibria. *Paper / collective manipulation*
 - **[Prompt Infection](https://arxiv.org/abs/2410.07283)** - LLM-to-LLM prompt injection that propagates between agents in multi-agent systems, with a tagging defence. *Paper / attack propagation*
