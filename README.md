@@ -82,6 +82,7 @@ Resources on the primitives that trustworthy agent-to-agent interaction depends 
 - **[From Conversations to Commitments: A Design Study of Shared Records for Agent-to-Business Coordination](https://arxiv.org/abs/2611.33373)** - Design study of Talea, which combines signed AT Protocol records with A2A task execution to tie agreements between independently operated agents to delegated authority, reserved resources and durable evidence, and identifies the access and release controls this still requires. *Paper / cross-organisational commitments*
 - **[Scaling Trust](https://aria.org.uk/opportunity-spaces/trust-everything-everywhere/scaling-trust/)** - ARIA programme building open tooling and foundational research for secure coordination between agents in adversarial settings. *Research programme / coordination*
 - **[Can Trustless Agents Be Trusted?](https://arxiv.org/abs/2606.26028)** - Empirical study of ERC-8004 identity and reputation registries showing weak evidence links, inactive registrations, low-cost reputation manipulation, and coordinated Sybil activity. *Paper / trust infrastructure*
+- **[Know Your Agent](https://github.com/RishabhPande/know-your-agent)** - Local testbed for verifiable agent identity: Ed25519-signed credentials that bind an agent to a human principal, scope and session window, with root-to-sub-agent delegation, cross-process replay protection and a hash-chained audit log. *Open-source / agent identity*
 
 ---
 
