@@ -112,6 +112,7 @@ Methods for detecting, attributing, and intervening on unsafe behaviour across d
 - **[Language-Action Decoupling: Speech as a Weak Proxy for Action in LLM Hierarchies](https://arxiv.org/abs/2611.36778)** - Shows in a simulated trading firm of founder, manager and trader agents that the manager's messages rarely reveal its capital-allocation decisions, so monitors of agent hierarchies should track resource allocations alongside messages. *Paper / action monitoring*
 
 ---
+- [Alook](https://alook.ai/agents) - Open-source (Apache-2.0) multiplayer AI team chat with human-in-the-loop shared oversight of local coding agents (Claude Code, Codex, OpenCode) and local PII hard-block guardrails ([GitHub](https://github.com/alookai/alook)).
 
 ## Multi-agent environments and simulation testbeds
 
